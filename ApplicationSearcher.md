@@ -1,0 +1,4 @@
+```
+class ApplicationSearcher
+end
+```
